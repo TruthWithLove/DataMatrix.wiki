@@ -1,0 +1,1 @@
+DateTime   Fiscal Amount    Transaction Number  Numerology  Description/Lesson Learned
