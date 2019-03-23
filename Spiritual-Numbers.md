@@ -1,0 +1,1 @@
+Numbers are everywhere, and if we approach them with a humble heart of love, giving, and openness, we could be more effective at creating God's good here on Earth.
