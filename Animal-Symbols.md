@@ -1,0 +1,1 @@
+Aggregation of animals that appear in the matrix, their meaning and how that could point to opportunities to grow into loving healthy people for the God of Truth and Love.
